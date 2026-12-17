@@ -5,7 +5,7 @@ go 1.26.0
 toolchain go1.27.5
 
 require (
-	cuelang.org/go v0.18.0
+	cuelang.org/go v0.18.1
 	github.com/fatih/color v1.19.0
 	github.com/go-git/go-git/v5 v5.19.5
 	github.com/go-logr/logr v1.4.4
